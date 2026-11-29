@@ -8,10 +8,10 @@ export const studio = {
   url: 'https://kokonut.cc',
 };
 
-// Store and web-app destinations. Haste's App Store button goes to the Google Play
-// listing until the iPhone listing is live: then put the App Store URL here and rebuild.
+// Store and web-app destinations. Haste shows only its Google Play button until the
+// iPhone listing is live: then put the App Store URL in hasteIos and rebuild.
 export const links = {
-  hasteIos: 'https://play.google.com/store/apps/details?id=com.kokonut.haste',
+  hasteIos: '',
   hasteAndroid: 'https://play.google.com/store/apps/details?id=com.kokonut.haste',
   burbleIos: 'https://apps.apple.com/app/id0000000001',
   burbleAndroid: 'https://play.google.com/store/apps/details?id=com.kokonut.burble',

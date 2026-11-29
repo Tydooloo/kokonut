@@ -12,7 +12,7 @@ const json = value => esc(JSON.stringify(value));
 /* ---------- Shared components ---------- */
 
 const store = (href, kind) => `<a class="store" href="${href}" ${ext}>${icon(kind === 'ios' ? 'phone' : 'play')}<span><small>${kind === 'ios' ? 'Download on the' : 'Get it on'}</small><strong>${kind === 'ios' ? 'App Store' : 'Google Play'}</strong></span></a>`;
-const stores = (ios, android) => `<div class="stores">${store(ios, 'ios')}${store(android, 'android')}</div>`;
+const stores = (ios, android) => `<div class="stores">${ios ? store(ios, 'ios') : ''}${store(android, 'android')}</div>`;
 // The small way back to the studio that every product page carries.
 const studioChip = () => `<a class="studio-chip" href="/" aria-label="Kokonut, the studio">${logo(20)}<span>kokonut</span></a>`;
 const hasteIcon = (size = 28) => `<img class="app-icon" src="/assets/haste/icon.webp" alt="" width="${size}" height="${size}">`;
