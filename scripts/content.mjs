@@ -8,10 +8,10 @@ export const studio = {
   url: 'https://kokonut.cc',
 };
 
-// Store and web-app destinations. The App Store IDs are placeholders until the
-// listings are live: replace them here and rebuild.
+// Store and web-app destinations. Haste's App Store button goes to the Google Play
+// listing until the iPhone listing is live: then put the App Store URL here and rebuild.
 export const links = {
-  hasteIos: 'https://apps.apple.com/app/id0000000000',
+  hasteIos: 'https://play.google.com/store/apps/details?id=com.kokonut.haste',
   hasteAndroid: 'https://play.google.com/store/apps/details?id=com.kokonut.haste',
   burbleIos: 'https://apps.apple.com/app/id0000000001',
   burbleAndroid: 'https://play.google.com/store/apps/details?id=com.kokonut.burble',
@@ -23,8 +23,8 @@ export const haste = {
   name: 'Haste',
   tagline: 'AI calorie tracker',
   description: 'Snap a photo, say it out loud or type it. Haste estimates calories and macros, you check the numbers, and your streak keeps going. Free on iPhone and Android.',
-  privacyPolicy: 'https://ntrvcwjtaccydacehjfn.supabase.co/functions/v1/haste-api/privacy',
-  deleteAccount: 'https://ntrvcwjtaccydacehjfn.supabase.co/functions/v1/haste-api/delete-account',
+  privacyPolicy: 'https://ntrvcwjtaccydacehjfn.supabase.co/functions/v1/haste-api-v13/privacy',
+  deleteAccount: 'https://ntrvcwjtaccydacehjfn.supabase.co/functions/v1/haste-api-v13/delete-account',
   supportMail: 'mailto:admin@kokonut.cc?subject=Haste%20support',
   // Real app screens rendered with sample data (Haste docs/screens).
   screens: [
@@ -62,6 +62,20 @@ export const haste = {
     ['Where is my journal stored?', 'Meals are saved on your phone first, then synced privately to your account. Voice is transcribed on the device. Photos are sent for an AI estimate only when you choose to.'],
     ['Does my voice get uploaded?', 'No. Haste turns speech into text on your phone with an on-device model. Only the text is used for an estimate.'],
     ['How do I delete my account?', 'Use Delete account in Settings. The account deletion page explains what is removed.'],
+  ],
+  // The fuller list on /haste/support/. Answers are HTML.
+  supportFaq: [
+    ['Where can I get Haste?', 'Haste is on the App Store for iPhone and on Google Play for Android. Sign in with Apple, Google or email and your journal follows you between phones.'],
+    ['Does it cost anything?', 'Haste is free to download and there are no ads. Logging, food search, barcodes and your history are free. AI estimates come with a daily allowance:<br>• Free: 3 AI inputs a day<br>• Plus: 20 a day, up to 5 of them in Careful mode on a sharper model<br>• Pro: 30 a day<br>Plus and Pro are monthly or yearly subscriptions. If you’re eligible, monthly plans start with a 1-week free trial and yearly plans with a 1-month free trial. The app shows your price before you buy, and subscriptions renew automatically until you cancel.'],
+    ['When does my daily limit reset?', 'At midnight UTC, which is 1 pm in New Zealand in summer and noon in winter. An estimate, correction or clarification each use one AI input.'],
+    ['How do I cancel?', 'iPhone: Settings → your name → Subscriptions → Haste → Cancel. Do it at least 24 hours before your trial or period ends.<br>Android: Play Store → your profile picture → Payments &amp; subscriptions → Subscriptions → Haste → Cancel.<br>You keep your plan until the date shown, then move to Free. Deleting the app or your Haste account doesn’t cancel it.'],
+    ['Can I get a refund?', 'iPhone: Apple handles refunds. Go to <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a>, pick the purchase and ask for a refund.<br>Android: email us the order number (it starts with GPA) from your Google Play receipt.'],
+    ['I paid but I’m still on Free', 'In Haste, open Settings → Plans &amp; AI allowance and pull down to refresh. Still Free? Tap Restore purchases. Use the Haste account you bought it with, and the same Apple ID or Google account on your phone. If that doesn’t work, email us.'],
+    ['I can’t sign in', 'Sign in the same way you signed up: Google, email, or Apple on iPhone. A different way can start a new, empty account. Using email? Tap Forgot password on the sign-in screen. If you hid your email with Sign in with Apple, your account is under a privaterelay.appleid.com address. Still stuck? Email us.'],
+    ['How accurate are the AI estimates?', 'They’re estimates, and they can be wrong. Haste shows its confidence and asks you to review portions and values before saving, so change anything that looks off. Saying how much you had helps, and for packaged food you can search or scan the barcode. You can report an estimate in the app, or email us a screenshot. Haste is for adults and is not a medical device or medical advice.'],
+    ['Where is my journal stored?', 'Meals are saved on your phone first, then synced privately to your account. Photos stay on your phone and aren’t synced. They’re only sent for an AI estimate when you choose to.'],
+    ['Does my voice get uploaded?', 'No. Haste turns speech into text on your phone with an on-device model. Only the text is used for an estimate.'],
+    ['How do I delete my account?', 'Cancel any subscription first (see “How do I cancel?”). Then open Settings → Profile &amp; account → Delete account. The <a href="https://ntrvcwjtaccydacehjfn.supabase.co/functions/v1/haste-api-v13/delete-account" target="_blank" rel="noopener noreferrer">account deletion page</a> explains what is removed and how to ask without the app.'],
   ],
 };
 

@@ -56,7 +56,8 @@ assert.ok(!readdirSync(root, { recursive: true }).some(path => /\.(apk|env)$/.te
 // Each world has its stylesheet and script, and the hooks its scene looks for.
 const hooks = {
   'index.html': ['hub', ['data-hub-stage', 'data-slide="haste"', 'data-slide="burble"', 'data-slide="cairn"', 'data-tab']],
-  'haste/index.html': ['haste', ['data-haste-stage', 'data-anchor', 'data-story', 'data-demo', 'data-meals', 'apps.apple.com', 'play.google.com']],
+  // Haste's App Store button points at Google Play until the iPhone listing is live.
+  'haste/index.html': ['haste', ['data-haste-stage', 'data-anchor', 'data-story', 'data-demo', 'data-meals', 'play.google.com']],
   'burble/index.html': ['burble', ['data-sheets', 'data-filing', 'data-stack', 'data-file-demo', 'data-ink', 'burble.kokonut.cc', 'apps.apple.com', 'play.google.com']],
   'cairn/index.html': ['cairn', ['data-pedal-stage', 'Not just', 'mailto:']],
   'aaron/index.html': ['aaron', ['data-ring-stage', 'data-portrait', 'data-cover="haste"', 'data-cover="burble"', 'data-cover="cairn"', 'University of Auckland']],

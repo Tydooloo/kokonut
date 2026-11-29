@@ -366,13 +366,14 @@ save('haste/support/', page({
   body: `${plainTop()}<main class="prose" id="main">
 <p class="eyebrow">${hasteIcon(22)} Haste support</p>
 <h1 data-words>${words('How can|we *help?*')}</h1>
-<p class="prose-lead">Email <a href="${haste.supportMail}">${studio.email}</a> and a person will reply. Include your phone model and what you were doing, and we can usually sort it out in one message.</p>
+<p class="prose-lead">Email <a href="${haste.supportMail}">${studio.email}</a> and a person will reply. Include your phone model and what you were doing, and we can usually sort it out in one message. A screenshot helps. Never send your password.</p>
 <div class="prose-actions"><a class="p-btn" href="${haste.supportMail}">${icon('mail')} Email support</a><a class="p-btn p-btn-ghost" href="/haste/">About Haste</a></div>
 <h2>Common questions</h2>
-<div class="faq">${haste.faq.map(([q, a]) => `<details><summary>${q}<i aria-hidden="true"></i></summary><p>${a}</p></details>`).join('')}</div>
+<div class="faq">${haste.supportFaq.map(([q, a]) => `<details><summary>${q}<i aria-hidden="true"></i></summary><p>${a}</p></details>`).join('')}</div>
 <h2>Your account and data</h2>
 <p><a href="${haste.privacyPolicy}" ${ext}>Haste privacy policy</a> · <a href="${haste.deleteAccount}" ${ext}>Delete your account</a></p>
 <p>You can also export your journal as a ZIP, or delete your account and its data, from Settings in the app.</p>
+<p>Haste is made by Kokonut Labs.</p>
 </main>${plainFoot()}`,
 }));
 
